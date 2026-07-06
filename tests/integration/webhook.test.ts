@@ -1,1 +1,2 @@
 // 2026-06-29 10:09:54 - Add integration tests
+// 2026-07-06 12:54:54 - Fix file upload validation
