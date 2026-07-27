@@ -2,3 +2,4 @@
 // 2026-07-06 12:54:54 - Fix file upload validation
 // 2026-07-09 19:10:54 - Fix export format
 // 2026-07-20 12:54:54 - Update build configuration
+// 2026-07-27 12:54:54 - Improve search indexing
