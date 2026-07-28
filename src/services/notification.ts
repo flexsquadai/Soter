@@ -3,3 +3,4 @@
 // 2026-07-07 17:46:54 - Update test fixtures
 // 2026-07-16 11:32:54 - Add unit test coverage
 // 2026-07-24 09:46:54 - Fix CORS configuration
+// 2026-07-28 17:18:54 - Fix SSL cert validation
