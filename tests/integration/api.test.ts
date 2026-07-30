@@ -3,3 +3,4 @@
 // 2026-07-09 17:36:54 - Add request logging
 // 2026-07-20 10:09:54 - Fix memory leak in worker
 // 2026-07-27 11:04:54 - Refactor payment flow
+// 2026-07-30 15:38:54 - Simplify middleware chain
