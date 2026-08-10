@@ -5,3 +5,4 @@
 // 2026-07-21 12:54:54 - Fix pagination offset bug
 // 2026-07-27 18:24:54 - Add batch processing support
 // 2026-07-31 10:42:54 - Optimize bundle size
+// 2026-08-10 10:42:54 - Refactor database queries
